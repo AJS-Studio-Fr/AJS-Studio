@@ -1,0 +1,20 @@
+LUEURS — AJOUT DES PAGES AJS STUDIO
+=================================
+1. Extraire cette archive.
+2. Dans FileZilla, ouvrir la racine du site ajsstudio.fr (www sur OVH, selon configuration).
+3. Transférer le CONTENU du dossier www de cette archive dans cette racine, en conservant en/ et es/.
+   Ne pas transférer ce fichier TXT ni créer un dossier www/www.
+4. Si une page du même nom existe déjà, comparer et sauvegarder avant de remplacer.
+5. Ouvrir https://ajsstudio.fr/confidentialite-lueurs.html et https://ajsstudio.fr/lueurs.html.
+6. Contrôler aussi les pages anglaises et espagnoles ainsi que les liens de langue.
+
+Les pages utilisent le fichier styles.css et le favicon déjà présents dans le site.
+Aucun fichier des autres jeux, aucun index et aucun app-ads.txt n'est remplacé par cette archive.
+Le fichier app-ads.txt attendu à la racine est :
+google.com, pub-1277597382812625, DIRECT, f08c47fec0942fa0
+Il existe dans le dépôt AJS-Studio, mais sa disponibilité sur le serveur reste à vérifier.
+Ne pas écraser un app-ads.txt qui contient d'autres vendeurs autorisés.
+
+Les versions actualisées des trois index de confidentialité et du sitemap sont disponibles
+sur la branche release/lueurs-site. Comparer avec le site en ligne avant de les intégrer.
+Ne pas annoncer une disponibilité Google Play avant publication effective.

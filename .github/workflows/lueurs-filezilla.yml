@@ -1,0 +1,26 @@
+name: Lueurs FileZilla package
+on:
+  push:
+    branches: [release/lueurs-site]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package only new Lueurs pages
+        run: |
+          mkdir -p package/www/en package/www/es
+          cp www/confidentialite-lueurs.html www/lueurs.html package/www/
+          cp www/en/lueurs-privacy.html www/en/lueurs.html package/www/en/
+          cp www/es/lueurs-privacy.html www/es/lueurs.html package/www/es/
+          cp LUEURS-FILEZILLA.txt package/
+          cd package
+          zip -r ../Lueurs-FileZilla.zip .
+          unzip -t ../Lueurs-FileZilla.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Lueurs-FileZilla
+          path: Lueurs-FileZilla.zip
+          if-no-files-found: error
